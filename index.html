@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .navbar-light .navbar-nav .nav-link {
+      color: oklab(78.449% 0.02852 0.11427);
+      font-size: 20px;
+    }
+
+    .h1,
+    h1 {
+      /* font-style: italic; */
+      font-size: 90px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+    }
+
+    .h2,
+    h2 {
+      font-size: 50px;
+    }
+
+    .fs-1 {
+      font-size: calc(1.375rem + 1.5vw) !important;
+      color: oklab(78.449% 0.02852 0.11427);
+      font-style: italic;
+
+    }
+
+    .btn-outline-light {
+      color: oklab(14.096% -0.00011 0.01732);
+      border-color: oklab(78.449% 0.02852 0.11427);
+
+    }
+
+    .carousel {
+      width: 90%;
+
+      margin: auto;
+
+    }
+
+    .bg-dark {
+      background-color: white !important;
+
+    }
+
+    .text-warning {
+      color: oklab(78.449% 0.02852 0.11427) !important;
+      background-color: black !important;
+
+    }
+  </style>
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold fs-2 " href="#"
+        style="color: oklab(13.979% 0 -0.00002);background-color: oklab(78.449% 0.02852 0.11427);">GLOSS & GLAM</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">HOME</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">ABOUT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#service">SERVICE</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#price">PRICE</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">CONTACT</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- welcome -->
+
+  <div class="container-fluid text-dark text-center">
+    <div class="row">
+      <div class="col-6 d-flex justify-content-center align-items-center p-4">
+        <div>
+          <p class="fs-1 fw-light">Welcome</p>
+          <h1>Beauty Salon</h1>
+          <h1>Fashion for Women</h1>
+
+
+        </div>
+
+      </div>
+
+      <div class="col-6 d-flex justify-content-center align-items-center p-4">
+        <img src="image1.png" height="700px" width="800px">
+      </div>
+    </div>
+  </div>
+
+  <!-- about us -->
+  <div class="container-fluid bg-light text-dark text-center p-3" id="about">
+    <div class="row">
+      <div class="col-6 d-flex justify-content-center align-items-center p-2">
+        <img src="about.jpg" height="500px" width="700px">
+      </div>
+      <div class="col-6 d-flex justify-content-center align-items-center p-4">
+        <div>
+          <p class="fs-1 fw-light">About Us</p>
+          <h2>Why People Choose Us!</h2>
+          <p><br>Beauty, we believe, is more than what meets the eye. Being one of the best salons in Kochi, our team at
+            Gloss & Glam, is driven to provide you with beauty services that are thoughtful and inclusive of your
+            everyday beauty needs as well as special occasions. Our beauty professionals are dedicated and well trained,
+            and we use the best products, brands, and equipment available in the beauty industry to provide you with the
+            finest service. </p>
+          <div>
+            <button class="btn btn-outline-warning  mt-4 p-3" type="submit">Read more</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- services -->
+    <div class="container-fluid border border-2 mt-4 shadow p-4 text-center" id="service">
+      <p style="font-size: 30px !important;
+    color: oklab(78.449% 0.02852 0.11427);
+    font-style: italic;">Our services</p>
+      <h2>Explore Our Services</h2>
+
+      <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+            aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+            aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+            aria-label="Slide 4"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"
+            aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner fst-italic">
+          <div class="carousel-item active">
+            <img src="slide1.jpg" class="d-block w-100" height="700px" alt="...">
+            <div class="carousel-caption d-none d-md-block fs-10">
+              <h2>Hair</h2>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="slide2.jpg" class="d-block w-100" height="700px" alt="...">
+            <div class="carousel-caption d-none d-md-block fs-10">
+              <h2>Makeup</h2>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="slide3.jpg" class="d-block w-100" height="700px" alt="...">
+            <div class="carousel-caption d-none d-md-block fs-10">
+              <h2>Facial Treatments</h2>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="slide4.jpg" class="d-block w-100" height="700px" alt="...">
+            <div class="carousel-caption d-none d-md-block fs-10">
+              <h2>Manicure</h2>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="slide5.jpg" class="d-block w-100" height="700px" alt="...">
+            <div class="carousel-caption d-none d-md-block fs-10">
+              <h2>Pedicure</h2>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+
+
+      <!-- pricing -->
+
+      <div class="container border border-2 mt-4 shadow p-1 text-center" id="price">
+        <p style="font-size: 30px !important;
+    color: oklab(78.449% 0.02852 0.11427);
+    font-style: italic;">Pricing</p>
+
+
+        <div class="row mb-3">
+          <div class="col-4 mb-3">
+            <div class="card ms-auto" style="width: 18rem;">
+              <img src="haircutog.jpg" height="300px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Haircut & Styling</h5>
+                <p><span style="text-decoration:line-through;font-style: italic;">₹999</span> ₹799/-</p>
+                <a href="#" class="btn btn-outline-warning">Book Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card ms-auto" style="width: 18rem;">
+              <img src="haircolor.jpg" height="300px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Hair Coloring</h5>
+                <p><span style="text-decoration:line-through;font-style: italic;">₹2499</span> ₹1899/-</p>
+
+                <a href="#" class="btn btn-outline-warning">Book Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card ms-auto" style="width: 18rem;">
+              <img src="facemakeup.jpg" height="300px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Bridal Makeup</h5>
+                <p><span style="text-decoration:line-through;font-style: italic;">₹7999</span> ₹6499/-</p>
+                <a href="#" class="btn btn-outline-warning">Book Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card ms-auto" style="width: 18rem;">
+              <img src="skincare1.jpg" height="300px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Facial</h5>
+                <p><span style="text-decoration:line-through;font-style: italic;">₹2000</span> ₹1499/-</p>
+
+                <a href="#" class="btn btn-outline-warning">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-4">
+            <div class="card ms-auto" style="width: 18rem;">
+              <img src="pedicure1.jpg" height="300px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Pedicure</h5>
+                <p><span style="text-decoration:line-through;font-style: italic;">₹799</span> ₹699/-</p>
+                <a href="#" class="btn btn-outline-warning">Book Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card ms-auto" style="width: 18rem;">
+              <img src="nail.jpg" height="300px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Manicure</h5>
+                <p><span style="text-decoration:line-through;font-style: italic;">₹799</span> ₹699/-</p>
+
+                <a href="#" class="btn btn-outline-warning">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- contact -->
+
+
+
+
+  <div class="container-fluid mt-4  p-4 bg-dark text-warning text-left" id="contact">
+    <!-- <div class="container text-dark bg-white p-5"> -->
+
+    <h2 class="contact-title mb-4" style="font-family: 'Your-Cursive-Font';">Contact us—</h2>
+
+
+    <div class="row text-left">
+      <div class="col-6">
+        <div class="mb-4">
+
+          <p><i class="fa-solid fa-location-dot"></i>123 Street, Kochi, Kerala</p>
+          <p><i class="fa-solid fa-phone"></i> +012 345 67890</p>
+          <p><i class="fa-solid fa-envelope"></i> kochi@glossandglam.com</p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="mb-3">
+
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="Enter your Name">
+        </div>
+
+
+        <div class="mb-3">
+
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" placeholder="Enter your Email address">
+        </div>
+
+
+
+        <div class="col-4">
+          <div class="mb-3">
+
+            <input type="submit" class="form-control" style="background-color:oklab(78.449% 0.02852 0.11427) ;">
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+</body>
+
+</html>
